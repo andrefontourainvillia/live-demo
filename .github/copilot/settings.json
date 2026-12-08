@@ -1,12 +1,10 @@
 {
-    "extraKnownMarketplaces": {
+  "extraKnownMarketplaces": {
     "frontiersquad-copilot": {
-        "source": {
-            "source": "github",
-            "repo": "microsoft/frontiersquad-copilot"
-        }
-    },
-    "enabledPlugins": {
-        "frontiersquad@frontiersquad-copilot": true
+      "source": { "source": "github", "repo": "microsoft/frontiersquad-copilot" }
     }
+  },
+  "enabledPlugins": {
+    "frontiersquad@frontiersquad-copilot": true
+  }
 }
