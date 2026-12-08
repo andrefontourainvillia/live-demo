@@ -118,6 +118,7 @@ footer { display: flex; justify-content: space-between; gap: 16px; padding: 27px
   .timer strong { font-size: 27px; }
   .challenge { flex-direction: column; align-items: stretch; padding: 22px; }
   .switches, .directions { align-self: center; }
+  .switch { width: 58px; }
   .radio { align-self: center; }
   footer span:nth-child(2) { display: none; }
 }
